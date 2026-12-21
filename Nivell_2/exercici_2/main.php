@@ -19,10 +19,8 @@ function averages($studentGrades) {
     $averageClassArray = [];
     foreach ($studentGrades as $studentName=>$studentGrade) {
         $averagePerStudent = array_sum($studentGrade) / count($studentGrade);
-
         echo "La mitjana de l'estudiant $studentName és de $averagePerStudent" . PHP_EOL;
-        array_push($averageClassArray, $averagePerStudent);
-        
+        array_push($averageClassArray, $averagePerStudent); 
     }
     $averageClass = array_sum($averageClassArray) / count ($averageClassArray) . PHP_EOL;
     echo "La mitjana de la classe és de $averageClass" . PHP_EOL;
