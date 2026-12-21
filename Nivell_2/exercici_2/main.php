@@ -6,7 +6,7 @@ A més, crea una funció que, donades les notes de tots els/les alumnes, ens mos
 */
 
 // Estructura -> $grades = ["Nom (key)" => (arrayNotes)[1, 2, 3, 4, 5]]
-$studentGrades = [
+$studentGradesArray = [
     "David" => [10, 10, 10, 10, 10], 
     "Dani" => [9, 8, 9, 7.5, 9], 
     "Andrés" => [5, 6, 7, 5, 6.5], 
@@ -14,7 +14,7 @@ $studentGrades = [
     "Victoria" => [10, 3.5, 0, 7, 8]
     ];
 
-print_r($studentGrades);
+print_r($studentGradesArray);
 
 function averages($studentGrades) {
     $averageClassArray = [];
@@ -29,7 +29,7 @@ function averages($studentGrades) {
     echo "La mitjana de la classe és de $averageClass" . PHP_EOL;
 }
 
-averages($studentGrades) . PHP_EOL;
+averages($studentGradesArray) . PHP_EOL;
 
 
 
