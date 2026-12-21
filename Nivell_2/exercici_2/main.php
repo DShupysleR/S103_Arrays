@@ -5,7 +5,6 @@
 A més, crea una funció que, donades les notes de tots els/les alumnes, ens mostri tant la mitjana de la nota de cada alumne, com la nota mitjana de la classe sencera.
 */
 
-// Estructura -> $grades = ["Nom (key)" => (arrayNotes)[1, 2, 3, 4, 5]]
 $studentGradesArray = [
     "David" => [10, 10, 10, 10, 10], 
     "Dani" => [9, 8, 9, 7.5, 9], 
