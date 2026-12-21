@@ -27,7 +27,7 @@ foreach ($list1 as $x) {
 var_dump($listCommon);
 
 
-/*    2 La mescla de la llista de convidats(sense repeticions).
+/*  2 La mescla de la llista de convidats(sense repeticions).
     Paso 1: Crear lista unica = lista 1
     Paso 2: Meter toda la lista 1 en lista unica
     Paso 3: Recorrer lista 2
@@ -45,4 +45,26 @@ foreach ($list2 as $x) {
 
 var_dump($listUnique);
 
+// 3 La llista de convidats exclusius de la primera llista.
 
+$listExcl1 = [];
+
+foreach ($list1 as $x) {
+    if (!in_array($x, $list2)) {
+        array_push($listExcl1, $x);
+    }
+}
+
+var_dump($listExcl1);
+
+// 4
+
+$listExcl2 = [];
+
+foreach ($list2 as $x) {
+    if (!in_array($x, $list1)) {
+        array_push($listExcl2, $x);
+    }
+}
+
+var_dump($listExcl2);
