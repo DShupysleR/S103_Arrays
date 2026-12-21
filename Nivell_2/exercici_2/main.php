@@ -5,7 +5,7 @@
 A més, crea una funció que, donades les notes de tots els/les alumnes, ens mostri tant la mitjana de la nota de cada alumne, com la nota mitjana de la classe sencera.
 */
 
-$studentGradesArray = [
+$test = [
     "David" => [10, 10, 10, 10, 10], 
     "Dani" => [9, 8, 9, 7.5, 9], 
     "Andrés" => [5, 6, 7, 5, 6.5], 
@@ -13,7 +13,7 @@ $studentGradesArray = [
     "Victoria" => [10, 3.5, 0, 7, 8]
     ];
 
-print_r($studentGradesArray);
+print_r($test);
 
 function averages($studentGrades) {
     $averageClassArray = [];
@@ -28,7 +28,7 @@ function averages($studentGrades) {
     echo "La mitjana de la classe és de $averageClass" . PHP_EOL;
 }
 
-averages($studentGradesArray) . PHP_EOL;
+averages($test) . PHP_EOL;
 
 
 
